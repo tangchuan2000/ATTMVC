@@ -1,5 +1,5 @@
 # ATTMVC
-Code for my TIP paper "Align then Tensorize: Multi-level Consistent Anchor Graph Learning for Scalable Multi-View Clustering (ATTMVC)".
+Code for TIP paper "Align then Tensorize: Multi-level Consistent Anchor Graph Learning for Scalable Multi-View Clustering (ATTMVC)".
 
 Please run the 'run.m', and reproduce the results on 'NGs' datasets.
 
